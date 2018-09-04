@@ -140,6 +140,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 56bc5dabb6c8aba4b8b9a0a20a1afa71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  box1: {fileID: 0}
+  box2: {fileID: 0}
+  box3: {fileID: 0}
+  box4: {fileID: 0}
+  box5: {fileID: 0}
+  box6: {fileID: 0}
+  box7: {fileID: 0}
+  box8: {fileID: 0}
+  box9: {fileID: 0}
+  box10: {fileID: 0}
+  boxes: []
+  TenGameObjects:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  numBoxes: 10
+  SomeBoxes: []
+  Spacing: 1.1
 --- !u!4 &1370112474
 Transform:
   m_ObjectHideFlags: 0
