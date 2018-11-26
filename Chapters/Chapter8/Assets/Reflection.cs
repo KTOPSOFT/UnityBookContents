@@ -37,7 +37,6 @@ public class Reflection : MonoBehaviour
         Type type = stuff.GetType();
         foreach (MemberInfo member in type.GetMembers())
         {
-
             Debug.Log(member);
         }
     }
