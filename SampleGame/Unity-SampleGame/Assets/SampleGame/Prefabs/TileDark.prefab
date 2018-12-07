@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5005316549918304700}
   - component: {fileID: 5015658024440736103}
   - component: {fileID: 6974464904246948319}
+  - component: {fileID: 2514466281804243366}
   m_Layer: 0
   m_Name: TileDark
   m_TagString: Untagged
@@ -108,3 +109,16 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &2514466281804243366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5982965067403035168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_GeneratorAsset: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: b38f4c4e2194f9d428096ed0f29c3a50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
